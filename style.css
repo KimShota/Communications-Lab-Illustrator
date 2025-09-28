@@ -1,0 +1,38 @@
+body{
+    display: flex; /* Use flex box to align everything properly */
+    flex-direction: column; /* Align each item vertically */
+    justify-content: center;/* Bring everything to the center vertically */
+    align-items: center; /* Bring everything to the center horizontally */
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff; 
+}
+
+.container{
+    display: flex; 
+    flex-direction: column;
+    align-items: center; 
+    gap: 10px; 
+}
+
+.sentence{
+    font-size: 30px;
+    margin-top: 40px; 
+}
+
+button {
+    margin-top: 10px; 
+    padding: 15px 25px; 
+    font-size: 30px; 
+    background: #7FFF00; 
+    border: none; 
+    border-radius: 8px; /* make egde round */
+    cursor: pointer; /* Use pointer */
+}
+
+button:hover{
+    background: #32CD32; 
+}
+
+svg{
+    width: 850px; 
+}
